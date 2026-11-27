@@ -86,6 +86,18 @@ namespace PigeonRush.Tests
             Assert.AreEqual(z, pigeon.transform.position.z, 0.001f, "o pombo não voa antes de calibrar");
         }
 
+        [Test]
+        public void CityUsesTheProjectMaterials()
+        {
+            foreach (var seg in gm.Spawner.ActiveSegments)
+            {
+                var mat = seg.ground.sharedMaterial;
+                Assert.IsNotNull(mat);
+                Assert.AreEqual("Street", mat.name, "a rua deve usar o material Street (sem ele o build fica rosa)");
+                Assert.AreEqual("Building", seg.buildingRenderers[0].sharedMaterial.name);
+            }
+        }
+
         [UnityTest]
         public IEnumerator FliesForwardAndRecyclesCitySegmentsWithPooling()
         {

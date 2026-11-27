@@ -72,7 +72,13 @@ namespace PigeonRush
             Instance = this;
             if (pigeon == null) pigeon = FindAnyObjectByType<PigeonFlightController>();
             if (difficulty == null) difficulty = FindAnyObjectByType<DifficultyManager>();
-            if (materials == null) materials = ScriptableObject.CreateInstance<GameMaterials>();
+            // A biblioteca fica em Resources para garantir que os materiais entrem no build.
+            if (materials == null) materials = Resources.Load<GameMaterials>("GameMaterials");
+            if (materials == null)
+            {
+                Debug.LogError("[PigeonRush] GameMaterials não encontrado: a cidade ficará sem materiais.");
+                materials = ScriptableObject.CreateInstance<GameMaterials>();
+            }
 
             rng = seed != 0 ? new System.Random(seed) : new System.Random();
             factory = new WorldFactory(materials);

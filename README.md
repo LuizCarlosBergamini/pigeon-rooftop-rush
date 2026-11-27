@@ -1,8 +1,10 @@
-# Pigeon Rooftop Rush
+﻿# Pigeon Rooftop Rush
 
 Endless flyer 3D para Android em que **o próprio celular vira o controle de voo**. Você inclina o aparelho para conduzir um pombo entre prédios, fios, outdoors, antenas, árvores, drones e outros pássaros. Ao mesmo tempo, administra a energia batendo asas, planando, pegando migalhas e aproveitando correntes de ar.
 
 Projeto 2 da disciplina de Desenvolvimento Mobile (2S2026), feito em **Unity 6.3 LTS (6000.3.8f1)** com **URP** e o **Input System**.
+
+![Tela inicial](docs/img/tela-inicial.png)
 
 | | |
 |---|---|

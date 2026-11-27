@@ -1,93 +1,99 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="11" result="Passed" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-27 03:33:52Z" end-time="2026-11-27 03:34:23Z" duration="31.4185933">
-  <test-suite type="TestSuite" id="1019" name="Pigeon Rooftop Rush" fullname="Pigeon Rooftop Rush" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-27 03:33:52Z" end-time="2026-11-27 03:34:23Z" duration="31.418593" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="12" result="Passed" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-27 16:01:33Z" end-time="2026-11-27 16:02:02Z" duration="29.5503676">
+  <test-suite type="TestSuite" id="1020" name="Pigeon Rooftop Rush" fullname="Pigeon Rooftop Rush" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-27 16:01:33Z" end-time="2026-11-27 16:02:02Z" duration="29.550368" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="PlayMode" />
     </properties>
-    <test-suite type="Assembly" id="1013" name="PigeonRush.Tests.PlayMode.dll" fullname="C:/Users/carlo/Documents/GitHub/Bene Project 2/Library/ScriptAssemblies/PigeonRush.Tests.PlayMode.dll" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-27 03:33:52Z" end-time="2026-11-27 03:34:23Z" duration="31.401540" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1014" name="PigeonRush.Tests.PlayMode.dll" fullname="C:/Users/carlo/Documents/GitHub/Bene Project 2/Library/ScriptAssemblies/PigeonRush.Tests.PlayMode.dll" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-27 16:01:33Z" end-time="2026-11-27 16:02:02Z" duration="29.540926" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="42116" />
+        <property name="_PID" value="18936" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="PlayMode" />
         <property name="EditorOnly" value="False" />
       </properties>
-      <test-suite type="TestSuite" id="1014" name="PigeonRush" fullname="PigeonRush" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-27 03:33:52Z" end-time="2026-11-27 03:34:23Z" duration="31.399707" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1015" name="PigeonRush" fullname="PigeonRush" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-27 16:01:33Z" end-time="2026-11-27 16:02:02Z" duration="29.539545" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1015" name="Tests" fullname="PigeonRush.Tests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-27 03:33:52Z" end-time="2026-11-27 03:34:23Z" duration="31.398316" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1016" name="Tests" fullname="PigeonRush.Tests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-27 16:01:33Z" end-time="2026-11-27 16:02:02Z" duration="29.538633" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestFixture" id="1001" name="GameplayTests" fullname="PigeonRush.Tests.GameplayTests" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-27 03:33:52Z" end-time="2026-11-27 03:34:23Z" duration="31.393031" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1001" name="GameplayTests" fullname="PigeonRush.Tests.GameplayTests" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-27 16:01:33Z" end-time="2026-11-27 16:02:02Z" duration="29.536654" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1007" name="DiveSpeedsUpAndBrakeSlowsDown" fullname="PigeonRush.Tests.GameplayTests.DiveSpeedsUpAndBrakeSlowsDown" methodname="DiveSpeedsUpAndBrakeSlowsDown" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1873993868" result="Passed" start-time="2026-11-27 03:33:52Z" end-time="2026-11-27 03:33:56Z" duration="4.539605" asserts="0">
+            <test-case id="1003" name="CityUsesTheProjectMaterials" fullname="PigeonRush.Tests.GameplayTests.CityUsesTheProjectMaterials" methodname="CityUsesTheProjectMaterials" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1089725131" result="Passed" start-time="2026-11-27 16:01:33Z" end-time="2026-11-27 16:01:34Z" duration="1.111878" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="DiveSpeedsUpAndBrakeSlowsDown" fullname="PigeonRush.Tests.GameplayTests.DiveSpeedsUpAndBrakeSlowsDown" methodname="DiveSpeedsUpAndBrakeSlowsDown" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="2014551424" result="Passed" start-time="2026-11-27 16:01:34Z" end-time="2026-11-27 16:01:38Z" duration="3.834766" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1005" name="FlapGivesLiftAndCostsEnergy" fullname="PigeonRush.Tests.GameplayTests.FlapGivesLiftAndCostsEnergy" methodname="FlapGivesLiftAndCostsEnergy" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1779872237" result="Passed" start-time="2026-11-27 03:33:56Z" end-time="2026-11-27 03:33:57Z" duration="0.995216" asserts="0">
+            <test-case id="1006" name="FlapGivesLiftAndCostsEnergy" fullname="PigeonRush.Tests.GameplayTests.FlapGivesLiftAndCostsEnergy" methodname="FlapGivesLiftAndCostsEnergy" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1733724326" result="Passed" start-time="2026-11-27 16:01:38Z" end-time="2026-11-27 16:01:38Z" duration="0.697280" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1003" name="FliesForwardAndRecyclesCitySegmentsWithPooling" fullname="PigeonRush.Tests.GameplayTests.FliesForwardAndRecyclesCitySegmentsWithPooling" methodname="FliesForwardAndRecyclesCitySegmentsWithPooling" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1996863525" result="Passed" start-time="2026-11-27 03:33:57Z" end-time="2026-11-27 03:34:07Z" duration="9.610647" asserts="0">
+            <test-case id="1004" name="FliesForwardAndRecyclesCitySegmentsWithPooling" fullname="PigeonRush.Tests.GameplayTests.FliesForwardAndRecyclesCitySegmentsWithPooling" methodname="FliesForwardAndRecyclesCitySegmentsWithPooling" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="387095053" result="Passed" start-time="2026-11-27 16:01:38Z" end-time="2026-11-27 16:01:48Z" duration="9.352903" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1008" name="FoodRestoresEnergyAndGivesPoints" fullname="PigeonRush.Tests.GameplayTests.FoodRestoresEnergyAndGivesPoints" methodname="FoodRestoresEnergyAndGivesPoints" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="399965155" result="Passed" start-time="2026-11-27 03:34:07Z" end-time="2026-11-27 03:34:08Z" duration="0.951582" asserts="0">
+            <test-case id="1009" name="FoodRestoresEnergyAndGivesPoints" fullname="PigeonRush.Tests.GameplayTests.FoodRestoresEnergyAndGivesPoints" methodname="FoodRestoresEnergyAndGivesPoints" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="2128781087" result="Passed" start-time="2026-11-27 16:01:48Z" end-time="2026-11-27 16:01:49Z" duration="0.778629" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1006" name="GlidingSinksSlowerThanNormalFlight" fullname="PigeonRush.Tests.GameplayTests.GlidingSinksSlowerThanNormalFlight" methodname="GlidingSinksSlowerThanNormalFlight" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="969358174" result="Passed" start-time="2026-11-27 03:34:08Z" end-time="2026-11-27 03:34:10Z" duration="2.104685" asserts="0">
+            <test-case id="1007" name="GlidingSinksSlowerThanNormalFlight" fullname="PigeonRush.Tests.GameplayTests.GlidingSinksSlowerThanNormalFlight" methodname="GlidingSinksSlowerThanNormalFlight" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1448699259" result="Passed" start-time="2026-11-27 16:01:49Z" end-time="2026-11-27 16:01:51Z" duration="1.957067" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1012" name="HighScoreIsSavedOnGameOver" fullname="PigeonRush.Tests.GameplayTests.HighScoreIsSavedOnGameOver" methodname="HighScoreIsSavedOnGameOver" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="329497218" result="Passed" start-time="2026-11-27 03:34:10Z" end-time="2026-11-27 03:34:12Z" duration="1.532412" asserts="0">
+            <test-case id="1013" name="HighScoreIsSavedOnGameOver" fullname="PigeonRush.Tests.GameplayTests.HighScoreIsSavedOnGameOver" methodname="HighScoreIsSavedOnGameOver" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="913971832" result="Passed" start-time="2026-11-27 16:01:51Z" end-time="2026-11-27 16:01:52Z" duration="1.436410" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1011" name="PauseFreezesTheGameAndResumeContinues" fullname="PigeonRush.Tests.GameplayTests.PauseFreezesTheGameAndResumeContinues" methodname="PauseFreezesTheGameAndResumeContinues" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="885331674" result="Passed" start-time="2026-11-27 03:34:12Z" end-time="2026-11-27 03:34:14Z" duration="1.925880" asserts="0">
+            <test-case id="1012" name="PauseFreezesTheGameAndResumeContinues" fullname="PigeonRush.Tests.GameplayTests.PauseFreezesTheGameAndResumeContinues" methodname="PauseFreezesTheGameAndResumeContinues" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="74773577" result="Passed" start-time="2026-11-27 16:01:52Z" end-time="2026-11-27 16:01:54Z" duration="1.673551" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1009" name="ShieldAbsorbsOneHitAndSecondHitEndsTheRun" fullname="PigeonRush.Tests.GameplayTests.ShieldAbsorbsOneHitAndSecondHitEndsTheRun" methodname="ShieldAbsorbsOneHitAndSecondHitEndsTheRun" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="875661219" result="Passed" start-time="2026-11-27 03:34:14Z" end-time="2026-11-27 03:34:16Z" duration="2.824872" asserts="0">
+            <test-case id="1010" name="ShieldAbsorbsOneHitAndSecondHitEndsTheRun" fullname="PigeonRush.Tests.GameplayTests.ShieldAbsorbsOneHitAndSecondHitEndsTheRun" methodname="ShieldAbsorbsOneHitAndSecondHitEndsTheRun" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1442507759" result="Passed" start-time="2026-11-27 16:01:54Z" end-time="2026-11-27 16:01:56Z" duration="2.604420" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1002" name="StartsOnCalibrationScreen" fullname="PigeonRush.Tests.GameplayTests.StartsOnCalibrationScreen" methodname="StartsOnCalibrationScreen" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="545340891" result="Passed" start-time="2026-11-27 03:34:16Z" end-time="2026-11-27 03:34:17Z" duration="1.016942" asserts="0">
+            <test-case id="1002" name="StartsOnCalibrationScreen" fullname="PigeonRush.Tests.GameplayTests.StartsOnCalibrationScreen" methodname="StartsOnCalibrationScreen" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1394662482" result="Passed" start-time="2026-11-27 16:01:56Z" end-time="2026-11-27 16:01:57Z" duration="0.894069" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1010" name="UpdraftLiftsThePigeonAndRechargesEnergy" fullname="PigeonRush.Tests.GameplayTests.UpdraftLiftsThePigeonAndRechargesEnergy" methodname="UpdraftLiftsThePigeonAndRechargesEnergy" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1610995178" result="Passed" start-time="2026-11-27 03:34:17Z" end-time="2026-11-27 03:34:19Z" duration="1.443301" asserts="0">
+            <test-case id="1011" name="UpdraftLiftsThePigeonAndRechargesEnergy" fullname="PigeonRush.Tests.GameplayTests.UpdraftLiftsThePigeonAndRechargesEnergy" methodname="UpdraftLiftsThePigeonAndRechargesEnergy" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="499765513" result="Passed" start-time="2026-11-27 16:01:57Z" end-time="2026-11-27 16:01:58Z" duration="1.279523" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1004" name="WithoutFlappingThePigeonFallsAndTheRunEnds" fullname="PigeonRush.Tests.GameplayTests.WithoutFlappingThePigeonFallsAndTheRunEnds" methodname="WithoutFlappingThePigeonFallsAndTheRunEnds" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1640238461" result="Passed" start-time="2026-11-27 03:34:19Z" end-time="2026-11-27 03:34:23Z" duration="4.417367" asserts="0">
+            <test-case id="1005" name="WithoutFlappingThePigeonFallsAndTheRunEnds" fullname="PigeonRush.Tests.GameplayTests.WithoutFlappingThePigeonFallsAndTheRunEnds" methodname="WithoutFlappingThePigeonFallsAndTheRunEnds" classname="PigeonRush.Tests.GameplayTests" runstate="Runnable" seed="1080061544" result="Passed" start-time="2026-11-27 16:01:58Z" end-time="2026-11-27 16:02:02Z" duration="3.894043" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />

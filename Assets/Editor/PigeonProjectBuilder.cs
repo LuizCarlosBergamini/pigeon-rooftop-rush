@@ -193,11 +193,17 @@ namespace PigeonRush.EditorTools
 
         public static GameMaterials CreateMaterials()
         {
-            const string path = "Assets/Materials/GameMaterials.asset";
+            const string oldPath = "Assets/Materials/GameMaterials.asset";
+            const string path = "Assets/Resources/GameMaterials.asset";
+            Directory.CreateDirectory("Assets/Resources");
+            if (AssetDatabase.LoadAssetAtPath<GameMaterials>(oldPath) != null)
+            {
+                AssetDatabase.Refresh();
+                AssetDatabase.MoveAsset(oldPath, path);
+            }
             var lib = AssetDatabase.LoadAssetAtPath<GameMaterials>(path);
             if (lib == null)
             {
-                Directory.CreateDirectory(MaterialsDir);
                 lib = ScriptableObject.CreateInstance<GameMaterials>();
                 AssetDatabase.CreateAsset(lib, path);
             }
@@ -382,6 +388,9 @@ namespace PigeonRush.EditorTools
 
             Directory.CreateDirectory("Assets/Scenes");
             EditorSceneManager.SaveScene(scene, ScenePath);
+
+            var check = new SerializedObject(spawner).FindProperty("materials").objectReferenceValue;
+            Debug.Log("[PigeonRush] SpawnManager.materials = " + (check != null ? AssetDatabase.GetAssetPath(check) : "NULO"));
         }
 
         private static void SetBuildScenes()

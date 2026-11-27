@@ -7,9 +7,9 @@
 | SuÃ­te | Testes | Aprovados | Falhas |
 |---|---|---|---|
 | EditMode (lÃ³gica) | 19 | **19** | 0 |
-| PlayMode (jogabilidade na cena `Gameplay`) | 11 | **11** | 0 |
+| PlayMode (jogabilidade na cena `Gameplay`) | 12 | **12** | 0 |
 | Build Android (APK e AAB) | 2 | **2** | 0 |
-| **Total** | **32** | **32** | **0** |
+| **Total** | **33** | **33** | **0** |
 
 Todos os testes automatizados passaram. Os resultados brutos (formato NUnit XML) estÃ£o em [`test-results-editmode.xml`](test-results-editmode.xml) e [`test-results-playmode.xml`](test-results-playmode.xml). Para reproduzir, veja a seÃ§Ã£o *Testes automatizados* do [README](../README.md).
 
@@ -55,6 +55,7 @@ Os testes de PlayMode rodam a cena real do jogo. A entrada (sensor/teclado) Ã©
 
 | # | Caso de teste | Resultado esperado | Resultado |
 |---|---|---|---|
+| 4.0 | Materiais da cidade | Rua e prédios usam os materiais do projeto (evita objetos rosa no build) | ✅ Aprovado |
 | 4.1 | Abrir o jogo | ComeÃ§a na tela de calibragem, pombo parado | âœ… Aprovado |
 | 4.2 | Voo de 9 s acima dos obstÃ¡culos | Mais de 90 m voados, blocos novos gerados, blocos antigos devolvidos ao pool, nenhum bloco novo instanciado | âœ… Aprovado |
 | 4.3 | NÃ£o bater asas | Pombo perde altura, cai na rua e o voo termina ("VocÃª caiu na rua!") | âœ… Aprovado |
