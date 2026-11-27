@@ -1,0 +1,41 @@
+{
+    "name": "PigeonInputActions",
+    "maps": [
+        {
+            "name": "Flight",
+            "id": "3f1c6a52-6c1b-4c7e-9f1e-2a1f0d6b7a01",
+            "actions": [
+                { "name": "Steer", "type": "Value", "id": "a1b2c3d4-0001-4000-8000-000000000001", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Flap", "type": "Button", "id": "a1b2c3d4-0001-4000-8000-000000000002", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Glide", "type": "Button", "id": "a1b2c3d4-0001-4000-8000-000000000003", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Dive", "type": "Button", "id": "a1b2c3d4-0001-4000-8000-000000000004", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Brake", "type": "Button", "id": "a1b2c3d4-0001-4000-8000-000000000005", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "PointerPress", "type": "Button", "id": "a1b2c3d4-0001-4000-8000-000000000006", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "PointerPosition", "type": "Value", "id": "a1b2c3d4-0001-4000-8000-000000000007", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true }
+            ],
+            "bindings": [
+                { "name": "WASD", "id": "b0000000-0000-4000-8000-000000000001", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "b0000000-0000-4000-8000-000000000002", "path": "<Keyboard>/w", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "b0000000-0000-4000-8000-000000000003", "path": "<Keyboard>/s", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "b0000000-0000-4000-8000-000000000004", "path": "<Keyboard>/a", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "b0000000-0000-4000-8000-000000000005", "path": "<Keyboard>/d", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "Arrows", "id": "b0000000-0000-4000-8000-000000000006", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "b0000000-0000-4000-8000-000000000007", "path": "<Keyboard>/upArrow", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "b0000000-0000-4000-8000-000000000008", "path": "<Keyboard>/downArrow", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "b0000000-0000-4000-8000-000000000009", "path": "<Keyboard>/leftArrow", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "b0000000-0000-4000-8000-000000000010", "path": "<Keyboard>/rightArrow", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": true },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000011", "path": "<Gamepad>/leftStick", "interactions": "", "processors": "", "groups": "", "action": "Steer", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000012", "path": "<Keyboard>/space", "interactions": "", "processors": "", "groups": "", "action": "Flap", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000013", "path": "<Gamepad>/buttonSouth", "interactions": "", "processors": "", "groups": "", "action": "Flap", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000014", "path": "<Keyboard>/leftShift", "interactions": "", "processors": "", "groups": "", "action": "Glide", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000015", "path": "<Gamepad>/rightTrigger", "interactions": "", "processors": "", "groups": "", "action": "Glide", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000016", "path": "<Keyboard>/q", "interactions": "", "processors": "", "groups": "", "action": "Dive", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000017", "path": "<Keyboard>/leftCtrl", "interactions": "", "processors": "", "groups": "", "action": "Dive", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000018", "path": "<Keyboard>/e", "interactions": "", "processors": "", "groups": "", "action": "Brake", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000019", "path": "<Pointer>/press", "interactions": "", "processors": "", "groups": "", "action": "PointerPress", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "b0000000-0000-4000-8000-000000000020", "path": "<Pointer>/position", "interactions": "", "processors": "", "groups": "", "action": "PointerPosition", "isComposite": false, "isPartOfComposite": false }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="19" result="Passed" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.1551565">
+  <test-suite type="TestSuite" id="1000" name="Pigeon Rooftop Rush" fullname="Pigeon Rooftop Rush" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.155157" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1024" name="PigeonRush.Tests.EditMode.dll" fullname="C:/Users/carlo/Documents/GitHub/Bene Project 2/Library/ScriptAssemblies/PigeonRush.Tests.EditMode.dll" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.139271" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="12212" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1025" name="PigeonRush" fullname="PigeonRush" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.137819" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1026" name="Tests" fullname="PigeonRush.Tests" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.136487" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1014" name="DifficultyTests" fullname="PigeonRush.Tests.DifficultyTests" classname="PigeonRush.Tests.DifficultyTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.074451" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1018" name="AllSevenObstacleKindsCanAppear" fullname="PigeonRush.Tests.DifficultyTests.AllSevenObstacleKindsCanAppear" methodname="AllSevenObstacleKindsCanAppear" classname="PigeonRush.Tests.DifficultyTests" runstate="Runnable" seed="831895179" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.038029" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="ObstacleDensityGrowsWithDistanceAndCaps" fullname="PigeonRush.Tests.DifficultyTests.ObstacleDensityGrowsWithDistanceAndCaps" methodname="ObstacleDensityGrowsWithDistanceAndCaps" classname="PigeonRush.Tests.DifficultyTests" runstate="Runnable" seed="451024017" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001346" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="ObstacleWeightsAreRespected" fullname="PigeonRush.Tests.DifficultyTests.ObstacleWeightsAreRespected" methodname="ObstacleWeightsAreRespected" classname="PigeonRush.Tests.DifficultyTests" runstate="Runnable" seed="75332713" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.002487" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="SpeedStartsAtBase" fullname="PigeonRush.Tests.DifficultyTests.SpeedStartsAtBase" methodname="SpeedStartsAtBase" classname="PigeonRush.Tests.DifficultyTests" runstate="Runnable" seed="327792536" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001852" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="ZonesFollowTheCityProgression" fullname="PigeonRush.Tests.DifficultyTests.ZonesFollowTheCityProgression" methodname="ZonesFollowTheCityProgression" classname="PigeonRush.Tests.DifficultyTests" runstate="Runnable" seed="1656118297" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001180" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1009" name="ObjectPoolTests" fullname="PigeonRush.Tests.ObjectPoolTests" classname="PigeonRush.Tests.ObjectPoolTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.019737" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1012" name="DoubleReleaseIsIgnored" fullname="PigeonRush.Tests.ObjectPoolTests.DoubleReleaseIsIgnored" methodname="DoubleReleaseIsIgnored" classname="PigeonRush.Tests.ObjectPoolTests" runstate="Runnable" seed="1074575057" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.010399" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="ManyCyclesDoNotAllocateNewObjects" fullname="PigeonRush.Tests.ObjectPoolTests.ManyCyclesDoNotAllocateNewObjects" methodname="ManyCyclesDoNotAllocateNewObjects" classname="PigeonRush.Tests.ObjectPoolTests" runstate="Runnable" seed="1297246859" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.002998" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="PrewarmCreatesInactiveObjects" fullname="PigeonRush.Tests.ObjectPoolTests.PrewarmCreatesInactiveObjects" methodname="PrewarmCreatesInactiveObjects" classname="PigeonRush.Tests.ObjectPoolTests" runstate="Runnable" seed="1187714459" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001023" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="ReleasedObjectIsReused" fullname="PigeonRush.Tests.ObjectPoolTests.ReleasedObjectIsReused" methodname="ReleasedObjectIsReused" classname="PigeonRush.Tests.ObjectPoolTests" runstate="Runnable" seed="543843516" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001568" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1020" name="PowerupTests" fullname="PigeonRush.Tests.PowerupTests" classname="PigeonRush.Tests.PowerupTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.014123" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1021" name="ActivatingPowerupMakesItActiveWithDuration" fullname="PigeonRush.Tests.PowerupTests.ActivatingPowerupMakesItActiveWithDuration" methodname="ActivatingPowerupMakesItActiveWithDuration" classname="PigeonRush.Tests.PowerupTests" runstate="Runnable" seed="511412534" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.006364" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="ShieldIsConsumedOnce" fullname="PigeonRush.Tests.PowerupTests.ShieldIsConsumedOnce" methodname="ShieldIsConsumedOnce" classname="PigeonRush.Tests.PowerupTests" runstate="Runnable" seed="1350734841" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.000831" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="SummaryListsActivePowerups" fullname="PigeonRush.Tests.PowerupTests.SummaryListsActivePowerups" methodname="SummaryListsActivePowerups" classname="PigeonRush.Tests.PowerupTests" runstate="Runnable" seed="778891809" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.003638" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1001" name="SensorCalibrationTests" fullname="PigeonRush.Tests.SensorCalibrationTests" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.023766" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1008" name="CalibrationIsPersisted" fullname="PigeonRush.Tests.SensorCalibrationTests.CalibrationIsPersisted" methodname="CalibrationIsPersisted" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" seed="539546020" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.006861" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="InvertYFlipsVerticalAxis" fullname="PigeonRush.Tests.SensorCalibrationTests.InvertYFlipsVerticalAxis" methodname="InvertYFlipsVerticalAxis" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" seed="1393451688" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.005673" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="NeutralPositionGivesNoSteer" fullname="PigeonRush.Tests.SensorCalibrationTests.NeutralPositionGivesNoSteer" methodname="NeutralPositionGivesNoSteer" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" seed="1630986535" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001026" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="PullTopTowardPlayerClimbsAndPushDives" fullname="PigeonRush.Tests.SensorCalibrationTests.PullTopTowardPlayerClimbsAndPushDives" methodname="PullTopTowardPlayerClimbsAndPushDives" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" seed="2050432355" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001207" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="SmallHandTremorIsIgnoredByDeadZone" fullname="PigeonRush.Tests.SensorCalibrationTests.SmallHandTremorIsIgnoredByDeadZone" methodname="SmallHandTremorIsIgnoredByDeadZone" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" seed="195939616" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001902" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="SteerIsClampedToUnitRange" fullname="PigeonRush.Tests.SensorCalibrationTests.SteerIsClampedToUnitRange" methodname="SteerIsClampedToUnitRange" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" seed="94018933" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001672" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="TiltRightTurnsRight" fullname="PigeonRush.Tests.SensorCalibrationTests.TiltRightTurnsRight" methodname="TiltRightTurnsRight" classname="PigeonRush.Tests.SensorCalibrationTests" runstate="Runnable" seed="893227776" result="Passed" start-time="2026-11-27 03:29:38Z" end-time="2026-11-27 03:29:38Z" duration="0.001172" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/carlo/AppData/LocalLow/BeneFatec/Pigeon Rooftop Rush\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

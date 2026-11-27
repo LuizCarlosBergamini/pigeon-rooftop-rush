@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc462c2c2cd384c489b0e02c770c219f, type: 3}
+  m_Name: GameMaterials
+  m_EditorClassIdentifier: PigeonRush::PigeonRush.GameMaterials
+  street: {fileID: 2100000, guid: b785fec6a4d753c4ea7becba65bd3dae, type: 2}
+  laneMark: {fileID: 2100000, guid: 3ff6b706c34ca6c4c87d6b0242a35874, type: 2}
+  sidewalk: {fileID: 2100000, guid: 48870baec811b014aa1110b6f4b87946, type: 2}
+  building: {fileID: 2100000, guid: 0ec0074acc6583c4c9d0fe380dd32eed, type: 2}
+  windows: {fileID: 2100000, guid: 1d0d6f7ddcd45f64f912357c8624a660, type: 2}
+  roof: {fileID: 2100000, guid: eef9a036b186fb1498e6c2a618926c4e, type: 2}
+  pole: {fileID: 2100000, guid: 69c04ccf3a3b2e2499bd4082ca829352, type: 2}
+  wire: {fileID: 2100000, guid: d7d685c00e1f5964fabd1791e7675ebb, type: 2}
+  billboardFrame: {fileID: 2100000, guid: ae9a8bb35f644d84a88b5a15d6177f8b, type: 2}
+  billboardFace: {fileID: 2100000, guid: 1abcad19518e58d4e9bcd2fca4b89ce0, type: 2}
+  antenna: {fileID: 2100000, guid: 1b3127e0e9bb8b24ebd8ce5f4fbac38b, type: 2}
+  redLight: {fileID: 2100000, guid: c4a7936dafea15241bdc67268f43d8a9, type: 2}
+  treeTrunk: {fileID: 2100000, guid: 53b6813469c120144942a99319c98cce, type: 2}
+  treeLeaves: {fileID: 2100000, guid: 2f25497075d0a024380a23db575201d9, type: 2}
+  droneBody: {fileID: 2100000, guid: b6f6fc1e02f8cc342b4fa0a84e2df2fd, type: 2}
+  droneRotor: {fileID: 2100000, guid: d4ebc76937f33884c8a66b0a6e6d27fd, type: 2}
+  birdBody: {fileID: 2100000, guid: 282899d5a5d6f4041adb1e4268b53671, type: 2}
+  birdBeak: {fileID: 2100000, guid: df6354aaeb30e744a87377634a3fba21, type: 2}
+  pigeonBody: {fileID: 2100000, guid: f6ffb5427f4104648aacbd6e49ded314, type: 2}
+  pigeonHead: {fileID: 2100000, guid: a32d4157d1d1a1d41b3d83c36da18bdf, type: 2}
+  pigeonNeck: {fileID: 2100000, guid: fce4ac8a350b59040ba5292edbf7a818, type: 2}
+  pigeonWing: {fileID: 2100000, guid: 833c1e2a000a8fa418e93f08a88d8162, type: 2}
+  beak: {fileID: 2100000, guid: 2dbfebddeabdc5941925d1e14aea9d14, type: 2}
+  eye: {fileID: 2100000, guid: 820d4510aef85004fb03d3016010cf7b, type: 2}
+  food: {fileID: 2100000, guid: 40ef61c5a25d0f24a930bad60e2bd02c, type: 2}
+  shieldBubble: {fileID: 2100000, guid: c6059e4cbf6d56047b274b591c7b0bde, type: 2}
+  powerShield: {fileID: 2100000, guid: 0159119e72767d94282fd73ce7cebea9, type: 2}
+  powerGlider: {fileID: 2100000, guid: b3df811e8fd5e6a4483cadab39731d35, type: 2}
+  powerGolden: {fileID: 2100000, guid: d39f46df05f7f4f44a35718f09ebc2e1, type: 2}
+  powerMagnet: {fileID: 2100000, guid: 7d7abbbfecf42934a88ed6ea2a2b9a56, type: 2}
+  windUpdraft: {fileID: 2100000, guid: 8a52f204a8b36194489f8329edd7d601, type: 2}
+  windTailwind: {fileID: 2100000, guid: e619038df67ea184981db25269acf2db, type: 2}
+  windTurbulence: {fileID: 2100000, guid: ccb8fe36fe383c643b70e44a68f38011, type: 2}
+  streak: {fileID: 2100000, guid: d51d977a6c65b9248bd24e6a280f93aa, type: 2}
